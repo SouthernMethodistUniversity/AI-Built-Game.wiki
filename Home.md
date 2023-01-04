@@ -1,7 +1,7 @@
 # Scripting Prompts
 
 ## Scripting Prompt 1:
-write a player movement script for unity 2d using rigidbody
+_write a player movement script for unity 2d using rigidbody_
 ## OpenGPT Output 1:
 ```
 using System.Collections;
@@ -30,7 +30,7 @@ public class PlayerMovement : MonoBehaviour
 }
 ```
 ## Scripting Prompt 2:
-write unity script to reload level on key press r
+_write unity script to reload level on key press r_
 
 ## OpenGPT Output 2:
 ```
@@ -53,11 +53,11 @@ public class ReloadLevel : MonoBehaviour
 # Art Prompts
 
 ## Stable Diffusion Prompt 1:
-2d video game character sprite
+_2d video game character sprite_
 ## Stable Diffusion Output 1:
 ![Sprite of Player](https://i.imgur.com/Yo9LEZV.png) 
 
 ## Stable Diffusion Prompt 2: 
-2d video game grass platform
+_2d video game grass platform_
 ## Stable Diffusion Output 2:
 ![Platform with Grass](https://i.imgur.com/H4XQLGr.png) 
