@@ -53,9 +53,9 @@ public class ReloadLevel : MonoBehaviour
 ## Stable Diffusion Prompt 1:
 2d video game character sprite
 ## Stable Diffusion Output 1:
-![Sprite of Player](https://imgur.com/Yo9LEZV) 
+![Sprite of Player](https://i.imgur.com/Yo9LEZV.png) 
 
 ## Stable Diffusion Prompt 2: 
 2d video game grass platform
 ## Stable Diffusion Output 2:
-![Platform with Grass](https://imgur.com/H4XQLGr) 
+![Platform with Grass](https://i.imgur.com/H4XQLGr.png) 
