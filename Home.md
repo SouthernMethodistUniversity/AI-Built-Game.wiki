@@ -3,7 +3,7 @@
 ## Scripting Prompt 1:
 write a player movement script for unity 2d using rigidbody
 ## OpenGPT Output 1:
-
+```
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -28,12 +28,12 @@ public class PlayerMovement : MonoBehaviour
         rb.AddForce(movement * speed);
     }
 }
-
+```
 ## Scripting Prompt 2:
 write unity script to reload level on key press r
 
 ## OpenGPT Output 2:
-
+```
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
@@ -49,7 +49,7 @@ public class ReloadLevel : MonoBehaviour
         }
     }
 }
-
+```
 # Art Prompts
 
 ## Stable Diffusion Prompt 1:
