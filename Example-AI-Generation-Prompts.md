@@ -1,4 +1,4 @@
-<img src="https://i.imgur.com/5PbscMM.png" width="300" height ="175">
+<img src="https://i.imgur.com/AoHXUwJ.png" width="300" height ="175">
 
 [Link to game](https://simmer.io/@GH_ATSD/ai-built-game)
 
