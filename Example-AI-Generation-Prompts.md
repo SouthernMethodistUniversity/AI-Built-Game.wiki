@@ -2,6 +2,8 @@
 
 [Link to game](https://simmer.io/@GH_ATSD/ai-built-game)
 
+This game was built using Unity Game Engine.
+
 # Scripting Prompts
 
 ## Scripting Prompt 1:
